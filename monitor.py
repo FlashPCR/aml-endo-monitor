@@ -105,7 +105,7 @@ def send_ntfy(item):
         url,
         data=data,
         headers={
-            "Title": f"Nowość [{item['tag']}]",
+            "Title": f"Nowosc [{item['tag']}]",
             "Click": item["link"],
             "Tags": "microscope" if "PubMed" in item["tag"] else "dna",
         },
